@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Checkout - Mess Up</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    <div class="navbar">
+        <a href="index.html">Beranda</a>
+        <a href="produk.html">Produk</a>
+        <a href="tentang.html">Tentang Kami</a>
+        <a href="kontak.html">Kontak</a>
+    </div>
+
+    <div class="header">
+        <h1>Checkout</h1>
+    </div>
+
+    <div class="container">
+        <div class="checkout-form">
+            <h2>Form Pembelian</h2>
+            <form action="#" method="POST">
+                <div class="form-text">
+                    <label for="nama">Nama Lengkap *</label>
+                    <input type="text" id="nama" name="nama" required>
+                </div>
+
+                <div class="form-text">
+                    <label for="email">Email <span class="required">*</span></label>
+                    <input type="email" id="email" name="email" required>
+                </div>
+
+                <div class="form-text">
+                    <label for="telepon">Nomor Telepon <span class="required">*</span></label>
+                    <input type="tel" id="telepon" name="telepon" required>
+                </div>
+
+                <div class="form-text">
+                    <label for="alamat">Alamat Lengkap <span class="required">*</span></label>
+                    <textarea id="alamat" name="alamat" rows="3" required></textarea>
+                </div>
+
+                <div class="form-row">
+                    <div class="form-text">
+                        <label for="kota">Kota <span class="required">*</span></label>
+                        <input type="text" id="kota" name="kota" required>
+                    </div>
+
+                    <div class="form-text">
+                        <label for="kodepos">Kode Pos <span class="required">*</span></label>
+                        <input type="text" id="kodepos" name="kodepos" required>
+                    </div>
+                </div>
+
+                <div class="form-text">
+                    <label for="ukuran">Pilih Ukuran <span class="required">*</span></label>
+                    <select id="ukuran" name="ukuran" required>
+                        <option value="">-- Pilih Ukuran --</option>
+                        <option value="S">S (Small)</option>
+                        <option value="M">M (Medium)</option>
+                        <option value="L">L (Large)</option>
+                        <option value="XL">XL (Extra Large)</option>
+                    </select>
+                </div>
+
+                <div class="form-text">
+                    <label for="jumlah">Jumlah Barang <span class="required">*</span></label>
+                    <input type="number" id="jumlah" name="jumlah" value="1" min="1" required>
+                </div>
+
+                <div class="form-text">
+                    <label for="catatan">Catatan Tambahan (Opsional)</label>
+                    <textarea id="catatan" name="catatan" rows="3"></textarea>
+                </div>
+
+                <button type="submit" class="btn">Konfirmasi Pembelian</button>
+            </form>
+        </div>
+    </div>
+
+    <div class="footer">
+        <p>&copy; 2025 Mess Up. Hak Cipta Dilindungi.</p>
+    </div>
+</body>
+
+</html>
